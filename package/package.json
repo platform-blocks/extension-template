@@ -33,7 +33,7 @@
   },
   "license": "MIT",
   "peerDependencies": {
-    "@plocks/ui": "^0.5.0",
+    "@plocks/ui": "^0.5.1",
     "react": ">=18.0.0",
     "react-native": ">=0.73.0"
   },
@@ -56,7 +56,10 @@
   },
   "jest": {
     "preset": "jest-expo",
-    "testPathIgnorePatterns": ["/node_modules/", "<rootDir>/lib/"],
+    "testPathIgnorePatterns": [
+      "/node_modules/",
+      "<rootDir>/lib/"
+    ],
     "transformIgnorePatterns": [
       "/node_modules/(?!(.pnpm|react-native|@react-native|@react-native-community|expo|@expo|@expo-google-fonts|react-navigation|@react-navigation|@sentry/react-native|native-base|standard-navigation|@plocks|@tabler/icons-react-native|@shopify/flash-list|react-native-reanimated-carousel))",
       "/node_modules/react-native-reanimated/plugin/",
